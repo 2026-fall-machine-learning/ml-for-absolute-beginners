@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/agopinath/Downloads/ml-for-absolute-beginners/mlruns/1/models/m-ccea743208c44bf7b5b30aea22c4b257/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.15
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-ccea743208c44bf7b5b30aea22c4b257
+model_size_bytes: 11177
+model_uuid: m-ccea743208c44bf7b5b30aea22c4b257
+prompts: null
+run_id: db75e82966a848b791159ee3ed444844
+utc_time_created: '2026-11-23 21:40:42.184190'
