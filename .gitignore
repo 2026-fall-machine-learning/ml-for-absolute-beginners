@@ -1,0 +1,12 @@
+# Python / uv environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow local tracking store (runs, metrics, logged models)
+mlruns/
+mlartifacts/
+mlflow.db
